@@ -17,7 +17,7 @@
 :root { --yellow:#FFCD11; --black:#111111; --charcoal:#171717; --white:#FFFFFF; --gray:#F5F5F5; --text:#3a3a3a; --rule:#dcdcdc }
 * { box-sizing:border-box; margin:0 }
 html { scroll-padding-top:4.5rem }
-body { font:400 1rem/1.6 Inter,Geist,Arial,sans-serif; color:var(--text); background:var(--white) }
+body { font:400 .97rem/1.5 Inter,Geist,Arial,sans-serif; color:var(--text); background:var(--white) }
 .wrap { width:min(1140px,90%); margin:auto }
 a { color:inherit }
 :focus-visible { outline:3px solid var(--yellow); outline-offset:3px }
@@ -33,7 +33,7 @@ nav a { color:var(--white); text-decoration:none; font-size:.9rem; font-weight:5
 nav a:hover, nav a[aria-current] { border-color:var(--yellow); color:var(--yellow) }
 #menu { display:none; background:none; border:2px solid var(--white); color:var(--white); font:600 .85rem Inter,Arial,sans-serif; padding:.55rem .8rem; cursor:pointer }
 
-section { padding:clamp(3.2rem,7vw,5.5rem) 0 }
+section { padding:clamp(2rem,4vw,3rem) 0 }
 .black { background:var(--black); color:#d6d6d6 }
 .char { background:var(--charcoal); color:#d6d6d6 }
 .grayBg { background:var(--gray) }
@@ -42,30 +42,33 @@ section { padding:clamp(3.2rem,7vw,5.5rem) 0 }
 .black .label, .char .label { color:var(--yellow) }
 h1, h2, h3 { color:var(--black); line-height:1.1; letter-spacing:-.035em; text-wrap:balance }
 .black :is(h1,h2,h3), .char :is(h1,h2,h3) { color:var(--white) }
-h1 { font-size:clamp(2.6rem,7vw,5.2rem); font-weight:800 }
-h2 { font-size:clamp(1.8rem,4vw,2.8rem); font-weight:800; margin:.8rem 0 2rem }
-h3 { font-size:1.2rem; font-weight:700 }
+h1 { font-size:clamp(2.3rem,5.5vw,4rem); font-weight:800 }
+h2 { font-size:clamp(1.5rem,3vw,2.1rem); font-weight:800; margin:.4rem 0 1.1rem }
+h3 { font-size:1.08rem; font-weight:700 }
 p { max-width:70ch }
 
-.hero { padding:clamp(3.5rem,9vw,7rem) 0; background:
+.hero { padding:clamp(2.2rem,5vw,3.6rem) 0; background:
   linear-gradient(#ffffff08 1px,transparent 1px) 0 0/100% 4rem,
   linear-gradient(90deg,#ffffff08 1px,transparent 1px) 0 0/4rem 100%, var(--black) }
 .hero .role { color:var(--yellow); font-weight:600; letter-spacing:.02em }
-.hero .line { width:5.5rem; height:5px; background:var(--yellow); margin:1.4rem 0 }
-.hero .head { color:var(--white); font-size:clamp(1.3rem,2.6vw,1.9rem); font-weight:700; letter-spacing:-.02em; line-height:1.25; margin-bottom:1rem }
-.hero p { font-size:1.08rem }
-.badge { display:inline-flex; align-items:center; gap:.55rem; margin-top:1.5rem; border:1px solid #4a4a4a; padding:.4rem .85rem; font-size:.85rem; color:var(--white) }
+.hero .line { width:5.5rem; height:5px; background:var(--yellow); margin:.9rem 0 }
+.hero .head { color:var(--white); font-size:clamp(1.3rem,2.6vw,1.9rem); font-weight:700; letter-spacing:-.02em; line-height:1.25; margin-bottom:.6rem }
+.hero p { font-size:1.02rem }
+.row { display:flex; flex-wrap:wrap; align-items:center; gap:.9rem 1.5rem; margin-top:1.3rem }
+.badge { display:inline-flex; align-items:center; gap:.55rem; border:1px solid #4a4a4a; padding:.4rem .85rem; font-size:.85rem; color:var(--white) }
 .badge::before { content:""; width:.55rem; height:.55rem; background:var(--yellow); border-radius:50% }
-.cta { display:flex; flex-wrap:wrap; gap:.9rem; margin-top:2rem }
+.cta { display:flex; flex-wrap:wrap; gap:.9rem }
 .btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:.7rem 1.5rem; font-weight:700; font-size:.95rem; text-decoration:none; border:2px solid var(--yellow); background:var(--yellow); color:var(--black) }
 .btn:hover { background:var(--white); border-color:var(--white) }
 .btn.alt { background:transparent; border-color:var(--white); color:var(--white) }
 .btn.alt:hover { background:var(--white); color:var(--black) }
 
-.grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:1.2rem }
-.card { background:var(--white); border:1px solid var(--rule); border-top:4px solid var(--yellow); padding:1.5rem }
-.metric b { display:block; color:var(--black); font-size:clamp(2.2rem,4vw,3rem); font-weight:800; letter-spacing:-.05em; line-height:1.1; margin-bottom:.5rem }
-.project { border-top-color:var(--black); display:flex; flex-direction:column; gap:.7rem }
+.grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:.9rem }
+.metrics { grid-template-columns:repeat(6,1fr) }
+.card { background:var(--white); border:1px solid var(--rule); border-top:4px solid var(--yellow); padding:1rem 1.1rem }
+.metric { font-size:.85rem; line-height:1.4 }
+.metric b { display:block; color:var(--black); font-size:1.9rem; font-weight:800; letter-spacing:-.05em; line-height:1.1; margin-bottom:.35rem }
+.project { border-top-color:var(--black); display:flex; flex-direction:column; gap:.5rem }
 .cat { align-self:flex-start; background:var(--yellow); color:var(--black); font-size:.72rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding:.2rem .55rem }
 .outcome { border-left:4px solid var(--yellow); padding-left:.8rem; color:var(--black); font-weight:600 }
 .tags { display:flex; flex-wrap:wrap; gap:.4rem; list-style:none; padding:0; margin-top:auto }
@@ -74,29 +77,35 @@ p { max-width:70ch }
 .char .tags li { background:transparent; border-color:#555; color:var(--white); font-size:.85rem; padding:.3rem .65rem }
 .skill h3 { color:var(--yellow); font-size:1rem; border-bottom:1px solid #3a3a3a; padding-bottom:.6rem }
 
-.timeline { border-left:2px solid var(--rule); margin-left:.4rem; list-style:none; padding:0 }
-.timeline li { position:relative; padding:0 0 2rem 1.8rem }
-.timeline li::before { content:""; position:absolute; left:-.5rem; top:.3rem; width:.9rem; height:.9rem; background:var(--yellow); border:2px solid var(--black) }
+.timeline { display:grid; grid-auto-flow:column; grid-template-rows:repeat(3,auto); grid-template-columns:1fr 1fr; gap:0 2.5rem; margin-left:.4rem; list-style:none; padding:0 }
+.timeline li { position:relative; padding:0 0 1.1rem 1.5rem; border-left:2px solid var(--rule) }
+.timeline p { font-size:.92rem }
+.timeline li::before { content:""; position:absolute; left:-.55rem; top:.3rem; width:.9rem; height:.9rem; background:var(--yellow); border:2px solid var(--black) }
 .timeline time { font-size:.82rem; font-weight:700; color:var(--black); letter-spacing:.04em }
 .timeline .org { color:#666; font-weight:500; margin:.15rem 0 .4rem }
-.edu { display:grid; grid-template-columns:1fr 1fr; gap:1.2rem; border-top:3px solid var(--yellow); padding-top:1.5rem }
+.edu { display:grid; grid-template-columns:1fr 1fr; gap:1.2rem; border-top:3px solid var(--yellow); padding-top:1rem; margin-top:.3rem }
 .edu p { margin-top:.4rem }
-.icon { width:2.2rem; height:2.2rem; margin-bottom:1rem }
-.card p { margin-top:.5rem; font-size:.95rem }
+.icon { width:1.8rem; height:1.8rem; margin-bottom:.5rem }
+.card p { margin-top:.35rem; font-size:.9rem }
 
-.contact h2 { font-size:clamp(2rem,5vw,3.6rem); margin-bottom:1rem }
-.details { display:flex; flex-wrap:wrap; gap:.6rem 2rem; margin-top:2rem; list-style:none; padding:0 }
+.contact .wrap { display:grid; grid-template-columns:1.1fr 1fr; gap:1.5rem 3rem; align-items:center }
+.contact h2 { font-size:clamp(1.6rem,3.4vw,2.4rem); margin-bottom:0 }
+.details { display:flex; flex-wrap:wrap; gap:0 1.6rem; margin-top:.8rem; list-style:none; padding:0 }
 .details a { color:var(--white); text-decoration-color:var(--yellow); text-underline-offset:.3em; display:inline-block; padding:.6rem 0 }
 .details a:hover { color:var(--yellow) }
 footer { background:var(--black); color:#9a9a9a; border-top:1px solid #2c2c2c; padding:1.4rem 0; font-size:.82rem }
 
-@media (max-width:900px) { .grid3 { grid-template-columns:repeat(2,1fr) } }
+@media (max-width:1100px) { .metrics { grid-template-columns:repeat(3,1fr) } }
+@media (max-width:900px) { .grid3 { grid-template-columns:repeat(2,1fr) } .contact .wrap { grid-template-columns:1fr } }
 @media (max-width:720px) {
   #menu { display:block }
   nav ul { display:none; position:absolute; left:0; right:0; top:100%; background:var(--black); flex-direction:column; gap:0; padding:0 5% 1rem; border-bottom:3px solid var(--yellow) }
   nav.open ul { display:flex }
   nav a { padding:.85rem 0; border-bottom:1px solid #2c2c2c }
   .grid3, .edu { grid-template-columns:1fr }
+  .grid3.metrics, .grid3.skills { grid-template-columns:1fr 1fr }
+  .timeline { display:block }
+  .metric b { font-size:1.5rem }
   .btn { width:100% }
 }
 @media (prefers-reduced-motion:no-preference) {
@@ -133,11 +142,10 @@ footer { background:var(--black); color:#9a9a9a; border-top:1px solid #2c2c2c; p
     <div class="line"></div>
     <p class="head">Architecting Intelligent Enterprise Solutions</p>
     <p>18.5 years in IT, including 16.2 years with Caterpillar Inc. across Cat Supply and Services and Caterpillar IT. I lead enterprise architecture and build supply chain software, from Salesforce modernization and cloud security to AI-assisted workflows.</p>
-    <span class="badge">Based in Peoria, Illinois · Open to opportunities nationwide</span>
-    <div class="cta">
+    <div class="row"><div class="cta">
       <a class="btn" href="#projects">View Featured Projects</a>
       <a class="btn alt" href="./Kamesh-Arumugam.pdf" download>Download Resume</a>
-    </div>
+    </div><span class="badge">Based in Peoria, Illinois · Open to opportunities nationwide</span></div>
   </div>
 </section>
 
@@ -145,7 +153,7 @@ footer { background:var(--black); color:#9a9a9a; border-top:1px solid #2c2c2c; p
   <div class="wrap">
     <p class="label">Engineering Impact</p>
     <h2 id="impact-h">Measured outcomes</h2>
-    <div class="grid3">
+    <div class="grid3 metrics">
       <div class="card metric"><b>$2.2M</b>Estimated annual transportation cost savings from the Blue Yonder and E2open rollout.</div>
       <div class="card metric"><b>1,344</b>Users on a modernized dealer portal, including 657 dealers.</div>
       <div class="card metric"><b>50%</b>Faster feature delivery after order management modernization.</div>
@@ -211,7 +219,7 @@ footer { background:var(--black); color:#9a9a9a; border-top:1px solid #2c2c2c; p
   <div class="wrap">
     <p class="label">Technical Expertise</p>
     <h2 id="expertise-h">Tools I work with</h2>
-    <div class="grid3">
+    <div class="grid3 skills">
       <div class="skill"><h3>Architecture and integration</h3><ul class="tags"><li>Enterprise architecture</li><li>REST APIs</li><li>Event-driven services</li><li>SnapLogic</li><li>SAP</li></ul></div>
       <div class="skill"><h3>Cloud and data</h3><ul class="tags"><li>AWS Lambda</li><li>EventBridge</li><li>SQS</li><li>DynamoDB</li><li>Azure</li><li>Snowflake</li><li>AWS FinOps</li></ul></div>
       <div class="skill"><h3>Salesforce</h3><ul class="tags"><li>Platform development</li><li>Data Cloud (Data 360)</li><li>Agentforce (evaluation)</li><li>Integrations</li></ul></div>
@@ -266,10 +274,11 @@ footer { background:var(--black); color:#9a9a9a; border-top:1px solid #2c2c2c; p
 </section>
 
 <section class="black contact" id="contact" aria-labelledby="contact-h">
-  <div class="wrap">
+  <div class="wrap"><div>
     <p class="label">Contact</p>
     <h2 id="contact-h">Let's talk about your next architecture challenge.</h2>
-    <span class="badge">Based in Peoria, Illinois · Open to opportunities nationwide</span>
+    <div class="row"><span class="badge">Based in Peoria, Illinois · Open to opportunities nationwide</span></div>
+    </div><div>
     <div class="cta">
       <a class="btn" href="mailto:Kameshaks@gmail.com">Email Kamesh</a>
       <a class="btn alt" href="./Kamesh-Arumugam.pdf" download>Download Resume</a>
@@ -280,7 +289,7 @@ footer { background:var(--black); color:#9a9a9a; border-top:1px solid #2c2c2c; p
       <li><a href="https://www.linkedin.com/in/kameshcto/">linkedin.com/in/kameshcto</a></li>
       <li><a href="https://github.com/kameshcto">github.com/kameshcto</a></li>
       <li><a href="./">Full engineering portfolio</a></li>
-    </ul>
+    </ul></div>
   </div>
 </section>
 </main>
