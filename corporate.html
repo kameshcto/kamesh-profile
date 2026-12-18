@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamesh Arumugam | Senior Technical Architect | Engineering Portfolio</title>
+<meta name="description" content="Kamesh Arumugam, Senior Technical Architect. 18.5 years in IT across enterprise architecture, Salesforce, cloud, security and AI-assisted engineering. Open to opportunities nationwide.">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://kameshcto.github.io/kamesh-profile/corporate.html">
+<meta property="og:title" content="Kamesh Arumugam | Senior Technical Architect">
+<meta property="og:type" content="profile">
+<meta property="og:description" content="Enterprise architecture and hands-on engineering for supply chain software.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root { --yellow:#FFCD11; --black:#111111; --charcoal:#171717; --white:#FFFFFF; --gray:#F5F5F5; --text:#3a3a3a; --rule:#dcdcdc }
+* { box-sizing:border-box; margin:0 }
+html { scroll-padding-top:4.5rem }
+body { font:400 1rem/1.6 Inter,Geist,Arial,sans-serif; color:var(--text); background:var(--white) }
+.wrap { width:min(1140px,90%); margin:auto }
+a { color:inherit }
+:focus-visible { outline:3px solid var(--yellow); outline-offset:3px }
+.light :focus-visible { outline-color:var(--black) }
+.skip { position:absolute; left:1rem; top:-10rem; background:var(--yellow); color:var(--black); padding:.7rem 1rem; z-index:20; font-weight:700 }
+.skip:focus { top:.5rem }
+
+header { position:sticky; top:0; z-index:10; background:var(--black); border-bottom:1px solid #2c2c2c }
+header .wrap { display:flex; align-items:center; justify-content:space-between; min-height:4rem }
+.mono { color:var(--yellow); font-weight:800; font-size:1.4rem; letter-spacing:-.04em; text-decoration:none; border:2px solid var(--yellow); padding:.1rem .45rem }
+nav ul { display:flex; gap:1.6rem; list-style:none; padding:0 }
+nav a { color:var(--white); text-decoration:none; font-size:.9rem; font-weight:500; padding:1.35rem 0; border-bottom:3px solid transparent; display:block }
+nav a:hover, nav a[aria-current] { border-color:var(--yellow); color:var(--yellow) }
+#menu { display:none; background:none; border:2px solid var(--white); color:var(--white); font:600 .85rem Inter,Arial,sans-serif; padding:.55rem .8rem; cursor:pointer }
+
+section { padding:clamp(3.2rem,7vw,5.5rem) 0 }
+.black { background:var(--black); color:#d6d6d6 }
+.char { background:var(--charcoal); color:#d6d6d6 }
+.grayBg { background:var(--gray) }
+.label { font-size:.78rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--black); display:flex; align-items:center; gap:.8rem }
+.label::before { content:""; width:2.5rem; height:3px; background:var(--yellow) }
+.black .label, .char .label { color:var(--yellow) }
+h1, h2, h3 { color:var(--black); line-height:1.1; letter-spacing:-.035em; text-wrap:balance }
+.black :is(h1,h2,h3), .char :is(h1,h2,h3) { color:var(--white) }
+h1 { font-size:clamp(2.6rem,7vw,5.2rem); font-weight:800 }
+h2 { font-size:clamp(1.8rem,4vw,2.8rem); font-weight:800; margin:.8rem 0 2rem }
+h3 { font-size:1.2rem; font-weight:700 }
+p { max-width:70ch }
+
+.hero { padding:clamp(3.5rem,9vw,7rem) 0; background:
+  linear-gradient(#ffffff08 1px,transparent 1px) 0 0/100% 4rem,
+  linear-gradient(90deg,#ffffff08 1px,transparent 1px) 0 0/4rem 100%, var(--black) }
+.hero .role { color:var(--yellow); font-weight:600; letter-spacing:.02em }
+.hero .line { width:5.5rem; height:5px; background:var(--yellow); margin:1.4rem 0 }
+.hero .head { color:var(--white); font-size:clamp(1.3rem,2.6vw,1.9rem); font-weight:700; letter-spacing:-.02em; line-height:1.25; margin-bottom:1rem }
+.hero p { font-size:1.08rem }
+.badge { display:inline-flex; align-items:center; gap:.55rem; margin-top:1.5rem; border:1px solid #4a4a4a; padding:.4rem .85rem; font-size:.85rem; color:var(--white) }
+.badge::before { content:""; width:.55rem; height:.55rem; background:var(--yellow); border-radius:50% }
+.cta { display:flex; flex-wrap:wrap; gap:.9rem; margin-top:2rem }
+.btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:.7rem 1.5rem; font-weight:700; font-size:.95rem; text-decoration:none; border:2px solid var(--yellow); background:var(--yellow); color:var(--black) }
+.btn:hover { background:var(--white); border-color:var(--white) }
+.btn.alt { background:transparent; border-color:var(--white); color:var(--white) }
+.btn.alt:hover { background:var(--white); color:var(--black) }
+
+.grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:1.2rem }
+.card { background:var(--white); border:1px solid var(--rule); border-top:4px solid var(--yellow); padding:1.5rem }
+.metric b { display:block; color:var(--black); font-size:clamp(2.2rem,4vw,3rem); font-weight:800; letter-spacing:-.05em; line-height:1.1; margin-bottom:.5rem }
+.project { border-top-color:var(--black); display:flex; flex-direction:column; gap:.7rem }
+.cat { align-self:flex-start; background:var(--yellow); color:var(--black); font-size:.72rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding:.2rem .55rem }
+.outcome { border-left:4px solid var(--yellow); padding-left:.8rem; color:var(--black); font-weight:600 }
+.tags { display:flex; flex-wrap:wrap; gap:.4rem; list-style:none; padding:0; margin-top:auto }
+.tags li { font-size:.78rem; border:1px solid var(--rule); padding:.15rem .5rem; color:var(--black); background:var(--gray) }
+.char .tags { margin-top:.8rem }
+.char .tags li { background:transparent; border-color:#555; color:var(--white); font-size:.85rem; padding:.3rem .65rem }
+.skill h3 { color:var(--yellow); font-size:1rem; border-bottom:1px solid #3a3a3a; padding-bottom:.6rem }
+
+.timeline { border-left:2px solid var(--rule); margin-left:.4rem; list-style:none; padding:0 }
+.timeline li { position:relative; padding:0 0 2rem 1.8rem }
+.timeline li::before { content:""; position:absolute; left:-.5rem; top:.3rem; width:.9rem; height:.9rem; background:var(--yellow); border:2px solid var(--black) }
+.timeline time { font-size:.82rem; font-weight:700; color:var(--black); letter-spacing:.04em }
+.timeline .org { color:#666; font-weight:500; margin:.15rem 0 .4rem }
+.edu { display:grid; grid-template-columns:1fr 1fr; gap:1.2rem; border-top:3px solid var(--yellow); padding-top:1.5rem }
+.edu p { margin-top:.4rem }
+.icon { width:2.2rem; height:2.2rem; margin-bottom:1rem }
+.card p { margin-top:.5rem; font-size:.95rem }
+
+.contact h2 { font-size:clamp(2rem,5vw,3.6rem); margin-bottom:1rem }
+.details { display:flex; flex-wrap:wrap; gap:.6rem 2rem; margin-top:2rem; list-style:none; padding:0 }
+.details a { color:var(--white); text-decoration-color:var(--yellow); text-underline-offset:.3em; display:inline-block; padding:.6rem 0 }
+.details a:hover { color:var(--yellow) }
+footer { background:var(--black); color:#9a9a9a; border-top:1px solid #2c2c2c; padding:1.4rem 0; font-size:.82rem }
+
+@media (max-width:900px) { .grid3 { grid-template-columns:repeat(2,1fr) } }
+@media (max-width:720px) {
+  #menu { display:block }
+  nav ul { display:none; position:absolute; left:0; right:0; top:100%; background:var(--black); flex-direction:column; gap:0; padding:0 5% 1rem; border-bottom:3px solid var(--yellow) }
+  nav.open ul { display:flex }
+  nav a { padding:.85rem 0; border-bottom:1px solid #2c2c2c }
+  .grid3, .edu { grid-template-columns:1fr }
+  .btn { width:100% }
+}
+@media (prefers-reduced-motion:no-preference) {
+  html { scroll-behavior:smooth }
+  .btn, nav a { transition:background .15s, color .15s, border-color .15s }
+}
+@media print { header, .cta, #menu { display:none } section { padding:1.2rem 0 } .black, .char, .hero { background:#fff; color:#000 } .black :is(h1,h2,h3,.head), .char :is(h2,h3), .details a, .char .tags li { color:#000 } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap">
+    <a class="mono" href="#top" aria-label="Kamesh Arumugam, top of page">KA</a>
+    <nav aria-label="Main">
+      <button id="menu" aria-expanded="false" aria-controls="navlist">Menu</button>
+      <ul id="navlist">
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#career">Career</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero black" id="top">
+  <div class="wrap">
+    <p class="role">Senior Technical Architect</p>
+    <h1>Kamesh Arumugam</h1>
+    <div class="line"></div>
+    <p class="head">Architecting Intelligent Enterprise Solutions</p>
+    <p>18.5 years in IT, including 16.2 years with Caterpillar Inc. across Cat Supply and Services and Caterpillar IT. I lead enterprise architecture and build supply chain software, from Salesforce modernization and cloud security to AI-assisted workflows.</p>
+    <span class="badge">Based in Peoria, Illinois · Open to opportunities nationwide</span>
+    <div class="cta">
+      <a class="btn" href="#projects">View Featured Projects</a>
+      <a class="btn alt" href="./Kamesh-Arumugam.pdf" download>Download Resume</a>
+    </div>
+  </div>
+</section>
+
+<section class="grayBg light" id="impact" aria-labelledby="impact-h">
+  <div class="wrap">
+    <p class="label">Engineering Impact</p>
+    <h2 id="impact-h">Measured outcomes</h2>
+    <div class="grid3">
+      <div class="card metric"><b>$2.2M</b>Estimated annual transportation cost savings from the Blue Yonder and E2open rollout.</div>
+      <div class="card metric"><b>1,344</b>Users on a modernized dealer portal, including 657 dealers.</div>
+      <div class="card metric"><b>50%</b>Faster feature delivery after order management modernization.</div>
+      <div class="card metric"><b>1,000+</b>Team hours saved in 2025 through AI tools and automation.</div>
+      <div class="card metric"><b>6 weeks</b>Development time to move a mainframe application to Salesforce and microservices.</div>
+      <div class="card metric"><b>100+</b>People in the supply chain IT division whose architecture council I ran.</div>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="projects" aria-labelledby="projects-h">
+  <div class="wrap">
+    <p class="label">Featured Projects</p>
+    <h2 id="projects-h">Selected work</h2>
+    <div class="grid3">
+      <article class="card project">
+        <span class="cat">Modernization</span>
+        <h3>Dealer portal modernization</h3>
+        <p>Moved a mainframe application to Salesforce and microservices with a web portal for dealers, using AI-assisted development with security review.</p>
+        <p class="outcome">1,344 users, including 657 dealers. Development took six weeks.</p>
+        <ul class="tags"><li>Salesforce</li><li>Microservices</li><li>AI-assisted coding</li></ul>
+      </article>
+      <article class="card project">
+        <span class="cat">Supply chain</span>
+        <h3>Transportation transformation</h3>
+        <p>Led Blue Yonder and E2open onboarding for domestic and international transportation.</p>
+        <p class="outcome">Estimated $2.2M in annual savings.</p>
+        <ul class="tags"><li>Blue Yonder TMS</li><li>E2open</li><li>Integration</li></ul>
+      </article>
+      <article class="card project">
+        <span class="cat">Architecture</span>
+        <h3>Order management modernization</h3>
+        <p>Moved core order workflows off legacy systems, connecting Salesforce and SAP with Java and Python microservices.</p>
+        <p class="outcome">Feature delivery became 50% faster.</p>
+        <ul class="tags"><li>Salesforce</li><li>SAP</li><li>Java</li><li>Python</li></ul>
+      </article>
+      <article class="card project">
+        <span class="cat">Integration</span>
+        <h3>Supplier order visibility</h3>
+        <p>Led the integration that gave buyers and suppliers a shared view of purchase orders, inventory and shipments, from audit requirements to support handover.</p>
+        <p class="outcome">Live in production with real-time visibility.</p>
+        <ul class="tags"><li>Salesforce</li><li>Enterprise APIs</li><li>Load testing</li></ul>
+      </article>
+      <article class="card project">
+        <span class="cat">Hands-on build</span>
+        <h3>Order approval automation</h3>
+        <p>Built a Salesforce application to replace a .NET approval workflow and automated end-to-end tests across three systems.</p>
+        <p class="outcome">Reached production ahead of a release freeze.</p>
+        <ul class="tags"><li>Salesforce</li><li>Playwright</li><li>End-to-end testing</li></ul>
+      </article>
+      <article class="card project">
+        <span class="cat">Applied AI</span>
+        <h3>AI tools and automation rollout</h3>
+        <p>Rolled out GitHub Copilot, generative AI and workflow automation, including packing-list extraction with Azure AI Document Intelligence.</p>
+        <p class="outcome">Teams saved 1,000+ hours in 2025.</p>
+        <ul class="tags"><li>GitHub Copilot</li><li>Azure AI</li><li>RPA</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="char" id="expertise" aria-labelledby="expertise-h">
+  <div class="wrap">
+    <p class="label">Technical Expertise</p>
+    <h2 id="expertise-h">Tools I work with</h2>
+    <div class="grid3">
+      <div class="skill"><h3>Architecture and integration</h3><ul class="tags"><li>Enterprise architecture</li><li>REST APIs</li><li>Event-driven services</li><li>SnapLogic</li><li>SAP</li></ul></div>
+      <div class="skill"><h3>Cloud and data</h3><ul class="tags"><li>AWS Lambda</li><li>EventBridge</li><li>SQS</li><li>DynamoDB</li><li>Azure</li><li>Snowflake</li><li>AWS FinOps</li></ul></div>
+      <div class="skill"><h3>Salesforce</h3><ul class="tags"><li>Platform development</li><li>Data Cloud (Data 360)</li><li>Agentforce (evaluation)</li><li>Integrations</li></ul></div>
+      <div class="skill"><h3>AI and automation</h3><ul class="tags"><li>GitHub Copilot</li><li>Azure AI Document Intelligence</li><li>AI agent prototypes</li><li>RPA</li></ul></div>
+      <div class="skill"><h3>Software engineering</h3><ul class="tags"><li>Java</li><li>Python</li><li>Spring Boot</li><li>SQL</li><li>Playwright</li></ul></div>
+      <div class="skill"><h3>Security and delivery</h3><ul class="tags"><li>Cloud security</li><li>Identity and single sign-on</li><li>GitHub Actions</li><li>Azure DevOps</li><li>Code review</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="career" aria-labelledby="career-h">
+  <div class="wrap">
+    <p class="label">Career Journey</p>
+    <h2 id="career-h">Experience</h2>
+    <ol class="timeline">
+      <li><time>Nov 2025 – Present</time><h3>Senior IT Consultant</h3><p class="org">YASH Technologies · Senior Technical Architect for Caterpillar</p><p>Led a supplier integration through launch and support transition. Built an order approval application and automated tests across three systems.</p></li>
+      <li><time>Jan 2022 – Nov 2025</time><h3>Technical Architect</h3><p class="org">Caterpillar – Cat Supply and Services and Caterpillar IT</p><p>Led Blue Yonder and E2open onboarding for a transportation program that saved an estimated $2.2M annually. Led order modernization, architecture reviews and cost management across three AWS accounts.</p></li>
+      <li><time>May 2018 – Jan 2022</time><h3>Solution Lead</h3><p class="org">Caterpillar – Cat Supply and Services</p><p>Led delivery of automated transportation procurement workflows. The work earned the 2021 PSLD Innovation Award for rateCloud.</p></li>
+      <li><time>Mar 2015 – May 2018</time><h3>Techno-Functional Lead</h3><p class="org">Caterpillar · Peoria, IL (International Assignment)</p><p>Connected business and engineering teams on carrier bidding, automated freight quotes and integrated shipping services.</p></li>
+      <li><time>Sep 2010 – Apr 2015</time><h3>Application Support Team Lead</h3><p class="org">Caterpillar · Bangalore</p><p>Owned transportation application support and helped roll out logistics capabilities in China, Europe and India.</p></li>
+      <li><time>2007 – 2010</time><h3>Full-Stack Java Developer</h3><p class="org">Adport.net and 10K Info</p><p>Built Java web applications and improved search and database queries.</p></li>
+    </ol>
+    <div class="edu">
+      <div><h3>Education</h3><p>Master of Computer Applications, Jawaharlal Nehru Technological University, Hyderabad</p></div>
+      <div><h3>Certifications</h3><p>SnowPro Associate: Platform · Sun Certified Java Programmer · Six Sigma Green Belt</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="grayBg light" id="leadership" aria-labelledby="leadership-h">
+  <div class="wrap">
+    <p class="label">Leadership and Recognition</p>
+    <h2 id="leadership-h">How I lead</h2>
+    <div class="grid3">
+      <div class="card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="8.5" y="14" width="7" height="7"/><path d="M6.5 10v2h11v-2M12 12v2" stroke="#b58f00"/></svg>
+        <h3>Architecture council</h3>
+        <p>Ran council sessions for a supply chain IT division of more than 100 people, bringing enterprise and solution architects together to review design choices.</p>
+      </div>
+      <div class="card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.5 7 21l5-2.5 5 2.5-1.5-7.5" stroke="#b58f00"/></svg>
+        <h3>2021 PSLD Innovation Award</h3>
+        <p>Recognized for rateCloud, which automated transportation procurement workflows.</p>
+      </div>
+      <div class="card">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-3.5 2.5-6 6-6s6 2.5 6 6M15 14.5c3 0 6 1.5 6 5.5" stroke="#b58f00"/></svg>
+        <h3>2026 client and peer recognition</h3>
+        <p>Recognized by clients and peers for supplier integration, production automation and an AI interview agent prototype.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="black contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <p class="label">Contact</p>
+    <h2 id="contact-h">Let's talk about your next architecture challenge.</h2>
+    <span class="badge">Based in Peoria, Illinois · Open to opportunities nationwide</span>
+    <div class="cta">
+      <a class="btn" href="mailto:Kameshaks@gmail.com">Email Kamesh</a>
+      <a class="btn alt" href="./Kamesh-Arumugam.pdf" download>Download Resume</a>
+    </div>
+    <ul class="details">
+      <li><a href="mailto:Kameshaks@gmail.com">Kameshaks@gmail.com</a></li>
+      <li><a href="tel:+13096212331">+1 309-621-2331</a></li>
+      <li><a href="https://www.linkedin.com/in/kameshcto/">linkedin.com/in/kameshcto</a></li>
+      <li><a href="https://github.com/kameshcto">github.com/kameshcto</a></li>
+      <li><a href="./">Full engineering portfolio</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Independent personal portfolio of Kamesh Arumugam. Not affiliated with or endorsed by Caterpillar Inc.</div></footer>
+
+<script>
+const nav = document.querySelector('nav'), menu = document.getElementById('menu')
+menu.addEventListener('click', () => menu.setAttribute('aria-expanded', nav.classList.toggle('open')))
+const links = [...nav.querySelectorAll('a')]
+links.forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); menu.setAttribute('aria-expanded', false) }))
+const io = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting) links.forEach(a => a.getAttribute('href') === '#' + e.target.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'))
+}), { rootMargin: '-45% 0px -50% 0px' })
+document.querySelectorAll('main section[id]').forEach(s => io.observe(s))
+</script>
+</body>
+</html>
