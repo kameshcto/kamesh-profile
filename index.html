@@ -74,6 +74,16 @@
       <h2 id="work">Selected work at Caterpillar</h2>
       <div class="grid">
         <article>
+          <p class="label">2026 / Production integration</p>
+          <h3>From manual follow-ups to live order tracking</h3>
+          <p>I led the integration that gave buyers and suppliers a shared view of purchase orders, inventory and shipments. I worked with the supplier and business teams on audit requirements, tested performance under load and handed the service over to support after launch.</p>
+        </article>
+        <article>
+          <p class="label">2026 / Hands-on engineering</p>
+          <h3>Automating engineering changes</h3>
+          <p>I helped define which part replacements a bot could handle and built the Salesforce component that connected the workflow to the bot. I worked with the engineering and automation teams to bring it into production.</p>
+        </article>
+        <article>
           <p class="label">Modernization / Technical lead</p>
           <h3>1,344 users, including 657 dealers</h3>
           <p>I moved a mainframe application to Salesforce and microservices, giving dealers a web portal. With AI-assisted coding, our team completed development in six weeks.</p>
@@ -95,14 +105,21 @@
         </article>
       </div>
     </section>
+    <section class="skills" aria-labelledby="decision">
+      <p class="label">Architecture decision / Evaluating a prototype</p>
+      <h2 id="decision">Does a report need its own data pipeline?</h2>
+      <p><strong>What a prototype can prove.</strong> A Salesforce report can query Snowflake on demand through Data 360 Direct Access. Seeing the results in a test report confirms connectivity. It doesn&rsquo;t tell me whether direct queries will meet production needs.</p>
+      <p><strong>Where I would use it.</strong> For occasional, read-only reports, I would start with direct queries. That avoids maintaining a second copy, but report latency depends on the source query, and each run still consumes compute.</p>
+      <p><strong>What would change my recommendation.</strong> For frequent or complex reports, I would compare response times and total cost against a scheduled pipeline. I would also check permissions on both platforms, how fresh the data must be and whether users need to write changes back.</p>
+    </section>
     <section id="experience" aria-labelledby="career">
       <h2 id="career">Experience</h2>
       <div class="role">
         <time datetime="2025-11">Nov 2025 &ndash; Present</time>
         <div>
           <h3>Senior IT Consultant &middot; YASH Technologies</h3>
-          <p><strong>Senior Technical Architect on assignment at Caterpillar.</strong> I led a supplier integration from audit requirements through production launch, coordinating business, architecture and partner teams. I also build Playwright tests and prototype AI agents, including one for conducting interviews.</p>
-          <p><strong>2026 peer recognition:</strong> Colleagues recognized my work on high-priority integrations, an interview agent prototype and data improvements for handling escalations.</p>
+          <p><strong>Senior Technical Architect on assignment at Caterpillar.</strong> I owned two phases of infrastructure design and delivery, retired a legacy application and transitioned support to the new platform. I also investigate API latency, review Java, Python and Salesforce code, and help teams manage AWS costs.</p>
+          <p><strong>2026 recognition:</strong> Clients and peers recognized my contributions to supplier integration, production automation and an AI interview agent prototype I built.</p>
         </div>
       </div>
       <div class="role">
