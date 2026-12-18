@@ -1,82 +1,151 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kamesh Arumugam | Technical Architect · Sr IT Consultant</title>
-<meta name="description" content="18+ years: Java full-stack to Technical Architect. Supply chain, cloud (AWS FinOps), Gen AI, Salesforce, cyber security.">
-<style>
-:root{--bg:#0b1020;--card:#131a2e;--line:#2a3558;--txt:#e6ebff;--mut:#9aa6c9;--a1:#5b8cff;--a2:#22d3a6;--a3:#ffb547}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,Segoe UI,system-ui,sans-serif;background:radial-gradient(1200px 600px at 10% -10%,#1d2a5a 0,transparent 60%),var(--bg);color:var(--txt);line-height:1.55}
-.wrap{max-width:1100px;margin:auto;padding:48px 24px}
-header h1{font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.02em}
-header h1 span{background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.tag{color:var(--mut);font-size:1.15rem;margin:.5rem 0 1.5rem}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin:28px 0}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-.stat b{display:block;font-size:1.8rem;color:var(--a2)}
-.stat small{color:var(--mut)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{border:1px solid var(--line);background:#18213b;border-radius:999px;padding:5px 12px;font-size:.85rem}
-h2{margin:44px 0 18px;font-size:1.5rem}
-.tl{position:relative;padding-left:28px}
-.tl:before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:linear-gradient(var(--a2),var(--a1),#6b4cff)}
-.item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:18px;transition:transform .2s,border-color .2s}
-.item:hover{transform:translateX(4px);border-color:var(--a1)}
-.item:before{content:"";position:absolute;left:-26px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--a2)}
-.when{font-size:.8rem;font-weight:700;color:var(--a3);text-transform:uppercase;letter-spacing:.08em}
-.item h3{font-size:1.15rem;margin:2px 0}
-.org{color:var(--mut);font-size:.9rem;margin-bottom:8px}
-.item ul{padding-left:18px;columns:2 280px;column-gap:28px}
-.item li{margin:3px 0;break-inside:avoid}
-.award{display:inline-block;margin-top:10px;background:rgba(255,181,71,.12);color:var(--a3);border:1px solid rgba(255,181,71,.4);border-radius:8px;padding:4px 10px;font-size:.85rem}
-footer{color:var(--mut);text-align:center;margin-top:40px;font-size:.85rem}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kamesh Arumugam | Senior Technical Architect</title>
+  <meta name="description" content="Kamesh Arumugam, senior technical architect in Peoria, Illinois. Selected work in enterprise modernization, applied AI, cloud platforms and supply chain software.">
+  <style>
+    * { box-sizing: border-box }
+    body { margin:0; background:#f6f5ef; color:#112e32; font:1rem/1.6 system-ui,sans-serif }
+    .wrap { width:min(1080px,90%); margin:auto }
+    header { background:#0c3036; color:white }
+    nav, footer { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem }
+    nav { padding:1.2rem 0; border-bottom:1px solid #ffffff38 }
+    a { color:inherit; text-underline-offset:.25em; font-weight:650 }
+    a:hover { text-decoration-thickness:3px }
+    a:focus-visible { outline:3px solid #e79328; outline-offset:5px }
+    .cta { background:#baf6cd; color:#103436; padding:.55rem 1rem; border-radius:2rem; text-decoration:none }
+    .cta:hover { background:white }
+    .hero { padding:clamp(2rem,5vw,4.5rem) 0 }
+    .label, time { font:700 .8rem/1.5 ui-monospace,monospace; text-transform:uppercase; letter-spacing:.07em; color:#146858 }
+    header .label { color:#baf6cd }
+    h1,h2,h3,p { margin:0 }
+    h1,h2,h3 { line-height:1.14; letter-spacing:-.035em }
+    h1 { font-size:clamp(2.1rem,7vw,5.1rem); margin:.6rem 0 1rem }
+    .hero p:last-child { color:#deecea; font-size:clamp(1.05rem,2vw,1.35rem); max-width:64ch }
+    section { padding:2.5rem 0; border-bottom:1px solid #c9d4ce }
+    h2 { font-size:clamp(1.65rem,4vw,2.25rem); margin-bottom:1.4rem }
+    .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:1rem }
+    article { background:white; padding:clamp(1.25rem,3vw,2rem); border:1px solid #d7dfd9; border-radius:1rem }
+    article:first-child { background:#dff3e5 }
+    h3 { font-size:1.3rem }
+    article h3 { font-size:1.55rem; margin:.65rem 0 }
+    article p:last-child, .role p { color:#354f53 }
+    .role { display:grid; grid-template-columns:13rem 1fr; gap:1rem; padding:1.2rem 0; border-top:1px solid #c9d4ce }
+    .role p { margin-top:.4rem; max-width:76ch }
+    .skills p + p { margin-top:.65rem }
+    footer { padding:2rem 0 }
+    @media(max-width:720px) {
+      .grid,.role { grid-template-columns:1fr }
+      .role { gap:.35rem }
+      nav { font-size:.9rem }
+    }
+    @media print {
+      body { font-size:10pt }
+      .wrap { width:100% }
+      header, header .label, .hero p:last-child { background:white; color:black }
+      .hero,section,nav,footer { padding:.6rem 0 }
+      h1 { font-size:26pt }
+      h2 { font-size:16pt }
+      article,.role { break-inside:avoid; padding:.6rem }
+      .grid { grid-template-columns:1fr 1fr }
+      nav a { display:none }
+    }
+  </style>
 </head>
 <body>
-<div class="wrap">
-<header>
-  <h1>Kamesh <span>Arumugam</span></h1>
-  <p class="tag">Technical Architect &amp; Sr IT Consultant — Supply Chain Platforms · Cloud FinOps · Gen AI · Security</p>
-  <div class="chips">
-    <span class="chip">AWS FinOps</span><span class="chip">Gen AI / RPA</span><span class="chip">Salesforce (Data360, AIForce)</span>
-    <span class="chip">Blue Yonder TMS/FOM/WMS</span><span class="chip">e2Open · o9 · Transporeon</span><span class="chip">Java / J2EE</span>
-    <span class="chip">PostgreSQL</span><span class="chip">GitHub Migration</span><span class="chip">Cyber Security</span><span class="chip">Six Sigma Green Belt</span>
-  </div>
-  <div class="stats">
-    <div class="stat"><b>18+</b><small>Years in engineering &amp; architecture</small></div>
-    <div class="stat"><b>50+</b><small>LTAs delivered as Technical Architect</small></div>
-    <div class="stat"><b>3</b><small>Global regions — China, Europe, India GTOC rollout</small></div>
-    <div class="stat"><b>2021</b><small>PSLD Innovation Award (rateCloud)</small></div>
-  </div>
-</header>
-
-<h2>Professional Background</h2>
-<div class="tl">
-  <div class="item"><div class="when">Dec 2025 – Present</div><h3>Sr IT Consultant</h3><div class="org">Caterpillar IT</div>
-    <ul><li>AWS FinOps implementation</li><li>Gen AI solutions; SCM Gen AI (RPA)</li><li>Salesforce (Data360) and AIForce</li><li>Execution Lead — multiple projects</li><li>Enterprise initiatives — upgrades</li><li>MOCS deliverables</li><li>Cyber security</li></ul></div>
-
-  <div class="item"><div class="when">2024 – 2025</div><h3>Technical Architect</h3><div class="org">Caterpillar IT</div>
-    <ul><li>MOM implementation — COO India</li><li>SCM Technical Reviewer</li><li>Cyber security: AWS vulnerability remediation</li><li>EA initiatives: GitHub migrations, Java upgrade, Postgres migration</li></ul></div>
-
-  <div class="item"><div class="when">2022 – 2024</div><h3>Technical Architect</h3><div class="org">PSLD — IL/IS Division</div>
-    <ul><li>Accountable for technical deliverables for IL/IS division</li><li>Led division Architecture Council &amp; Innovation Forum</li><li>50+ LTAs, 10 TPRAs, 8 software onboardings, IIQ setup</li><li>AI POCs: Azure AI Document builder &amp; AI Office tools</li><li>Project Connect — e2Open integration</li></ul></div>
-
-  <div class="item"><div class="when">2018 – 2021</div><h3>Team Lead (Sr IT)</h3><div class="org">PSLD</div>
-    <ul><li>rateCloud implementation (Salesforce)</li><li>Freight order-to-pay system cost analysis</li><li>GTOC expansion to other regions</li><li>Freight settlement report automation</li><li>MPN — o9, BY WMS security risk mitigation &amp; expansion</li><li>Cyber security ownership for Procurement</li></ul>
-    <span class="award">🏆 PSLD Innovation Award 2021 — rateCloud</span></div>
-
-  <div class="item"><div class="when">2015 – 2018</div><h3>Solution &amp; Liaison Role (ISE)</h3><div class="org">Peoria</div>
-    <ul><li>Transportation &amp; transformation initiatives</li><li>Application modernization (Rate Management)</li><li>Spot quote automation through Salesforce</li><li>New bidding tools: TI Contract, Transporeon integration</li><li>eCommerce development &amp; support (UPS integrations)</li></ul></div>
-
-  <div class="item"><div class="when">2010 – 2015</div><h3>GTOC Support Lead · App Developer &amp; Support Lead</h3><div class="org">Caterpillar — CAB Lead</div>
-    <ul><li>Complete ownership: Blue Yonder FOM &amp; TMS support</li><li>GTOC implementation — China, Europe, India</li><li>BOBJ to report conversion</li><li>GMM — Infor system</li><li>Certified Six Sigma Green Belt</li></ul></div>
-
-  <div class="item"><div class="when">2007 – 2010</div><h3>Full Stack Java Developer</h3><div class="org">Adport · 10KInfo</div>
-    <ul><li>Web application development (Java / J2EE)</li><li>Search engine optimization</li><li>Certified Java Developer &amp; Web Service Developer</li></ul></div>
-</div>
-<footer>Kamesh Arumugam · Work Experience (Jan 2026)</footer>
-</div>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Profile">
+        <span>Peoria, Illinois</span>
+        <a href="#experience">Experience</a>
+        <a class="cta" href="https://www.linkedin.com/in/kameshcto/">Connect on LinkedIn &#8599;</a>
+      </nav>
+      <div class="hero">
+        <p class="label">Senior Technical Architect &middot; 18+ years</p>
+        <h1>Kamesh Arumugam</h1>
+        <p>I modernize the software that dealers, suppliers and logistics teams use to manage orders and freight. I lead architecture across teams and still build the applications, integrations and automated tests myself.</p>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section aria-labelledby="work">
+      <h2 id="work">Selected work at Caterpillar</h2>
+      <div class="grid">
+        <article>
+          <p class="label">Modernization / Technical lead</p>
+          <h3>1,344 users, including 657 dealers</h3>
+          <p>I moved a mainframe application to Salesforce and microservices, giving dealers a web portal. With AI-assisted coding, our team completed development in six weeks.</p>
+        </article>
+        <article>
+          <p class="label">Applied AI / Team adoption</p>
+          <h3>1,000+ hours saved in 2025</h3>
+          <p>Teams saved time across a rollout I led that combined GitHub Copilot, generative AI and workflow automation. For example, we used Azure AI Document Intelligence to extract data from packing lists.</p>
+        </article>
+        <article>
+          <p class="label">Salesforce / Individual contributor</p>
+          <h3>Rebuilding order approvals</h3>
+          <p>I built a Salesforce application to replace a .NET approval workflow and automated end-to-end tests across three systems. I worked directly with business users to accelerate acceptance testing and ship before a release freeze.</p>
+        </article>
+        <article>
+          <p class="label">Supply chain / Architecture lead</p>
+          <h3>50% faster feature delivery</h3>
+          <p>I led the modernization of our order management platform. We moved core workflows off legacy systems, connecting Salesforce and SAP with microservices written in Java and Python.</p>
+        </article>
+      </div>
+    </section>
+    <section id="experience" aria-labelledby="career">
+      <h2 id="career">Experience</h2>
+      <div class="role">
+        <time datetime="2025-11">Nov 2025 &ndash; Present</time>
+        <div>
+          <h3>Senior IT Consultant &middot; YASH Technologies</h3>
+          <p><strong>Senior Technical Architect on assignment at Caterpillar.</strong> I led a supplier integration from audit requirements through production launch, coordinating business, architecture and partner teams. I also build Playwright tests and prototype AI agents, including one for conducting interviews.</p>
+          <p><strong>2026 peer recognition:</strong> Colleagues recognized my work on high-priority integrations, an interview agent prototype and data improvements for handling escalations.</p>
+        </div>
+      </div>
+      <div class="role">
+        <time datetime="2022-01">Jan 2022 &ndash; Nov 2025</time>
+        <div>
+          <h3>Technical Architect &middot; Caterpillar</h3>
+          <p>I ran architecture council sessions for a supply chain IT division of more than 100 people. I built a cloud cost management program across three AWS accounts and led the adoption of Blue Yonder and E2open for domestic and international transportation.</p>
+        </div>
+      </div>
+      <div class="role">
+        <time datetime="2018-05">May 2018 &ndash; Jan 2022</time>
+        <div>
+          <h3>Solution Lead &middot; Caterpillar</h3>
+          <p>I automated transportation procurement using Salesforce, REST APIs and SnapLogic. The work earned the 2021 PSLD Innovation Award for rateCloud.</p>
+        </div>
+      </div>
+      <div class="role">
+        <time datetime="2010-09">2010 &ndash; 2018</time>
+        <div>
+          <h3>Application Support Lead to Techno-Functional Lead &middot; Caterpillar</h3>
+          <p>I supported transportation systems in China, Europe and India, then moved to Illinois to work on freight quotes, carrier bidding and UPS integrations.</p>
+        </div>
+      </div>
+      <div class="role">
+        <time datetime="2007-09">2007 &ndash; 2010</time>
+        <div>
+          <h3>Java Developer &middot; Adport.net and 10K Info</h3>
+          <p>I built Java web applications and improved search and database queries with PostgreSQL and MySQL.</p>
+        </div>
+      </div>
+    </section>
+    <section class="skills" aria-labelledby="skills">
+      <h2 id="skills">Technical background</h2>
+      <p><strong>Backend and integration:</strong> Python, Java, Spring Boot, SQL, REST APIs, Salesforce and event-driven services.</p>
+      <p><strong>Cloud and data:</strong> AWS Lambda, EventBridge, SQS, DynamoDB, CloudWatch, Azure and Snowflake.</p>
+      <p><strong>Delivery:</strong> Playwright, GitHub Actions, Azure DevOps, cloud security and AWS FinOps.</p>
+      <p><strong>Credentials:</strong> SnowPro Associate: Platform, Sun Certified Java Programmer and Six Sigma Green Belt.</p>
+      <p><strong>Education:</strong> Master of Computer Applications, Jawaharlal Nehru Technological University, Hyderabad.</p>
+    </section>
+  </main>
+  <footer class="wrap">
+    <strong>Kamesh Arumugam</strong>
+    <a href="https://www.linkedin.com/in/kameshcto/">linkedin.com/in/kameshcto</a>
+  </footer>
 </body>
 </html>
